@@ -1,0 +1,40 @@
+---
+title: Wireless Quest 3 PCVR
+description: How I set up a dedicated Quest 3 network and fixed Windows Internet Connection Sharing after reboot.
+permalink: /wireless-quest-3.html
+---
+
+# Wireless Quest 3 PCVR
+
+[Back to the rig overview](./)
+
+The headset has no USB or Link cable to the PC. The one wired hop is between the PC and the access point. This layout is for a PC that already gets internet over home Wi-Fi and has a free Ethernet port.
+
+```text
+Home Wi-Fi → Windows PC → Ethernet → Nest Wifi Pro → dedicated Wi-Fi → Quest 3
+              internet       wired     bridge mode                    Virtual Desktop
+```
+
+If your PC can already plug into your main router by Ethernet and your headset has a strong Wi-Fi connection to that router, start there. You may not need Internet Connection Sharing (ICS) or a second access point at all.
+
+## Set up the dedicated link
+
+1. Leave the Windows PC connected to home Wi-Fi. Connect its physical Ethernet port to a single [Nest Wifi Pro](https://store.google.com/us/product/nest_wifi_pro).
+2. Set the Nest up as a standalone access point in [bridge mode](https://support.google.com/googlehome/answer/6240987), using a separate Wi-Fi name. Google supports bridge mode on a single Nest device, not on the primary unit of a multi-unit mesh. This is a separate access point, not a change to the main home router.
+3. On the PC, press **Win + R**, enter `ncpa.cpl`, and open **Properties → Sharing** on the **Wi-Fi** adapter, which is the internet source. Enable **Allow other network users to connect through this computer’s Internet connection**. Select the **physical Ethernet** adapter going to the Nest, not a VPN or virtual adapter. This is Internet Connection Sharing, not a Windows network bridge.
+4. On the Quest 3, join the Nest’s Wi-Fi. Check that a website loads in the headset. In this setup, Windows supplied addresses on the `192.168.137.x` network and used `192.168.137.1` on the Ethernet side. The headset needs its own address, not the PC’s.
+5. Install the [Virtual Desktop Quest app and Windows Streamer](https://www.vrdesktop.net/). Sign in or pair as prompted, connect to the PC from the headset, and launch a VR title. Test the stream where you actually sit, then restart the PC and repeat both the browser and streaming checks.
+
+## If it works until you restart the PC
+
+**What happened here:** On Windows 11 26H2 build 26300.9974, both the Quest 3 and a MacBook lost internet on the Nest’s Wi-Fi after a reboot. The Nest appeared up, but DHCP and DNS were not coming up on the Ethernet side. The right adapters still appeared selected in Windows. Restarting the `SharedAccess` service alone didn’t help. Turning off Hyper-V didn’t fix it on its own; it was still off during the eventual successful test.
+
+**What worked here:**
+
+1. Reapply the same ICS pair: **Wi-Fi → physical Ethernet**. This restored service temporarily.
+2. If the failure repeats after a restart, and only if you’re comfortable editing the registry, open **Registry Editor** as an administrator. Export this key as a backup before making any change:
+   `HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\SharedAccess`
+3. In that key, add a **DWORD (32-bit)** named `EnableRebootPersistConnection` with value `1`. The value was absent on this PC. If it already exists on yours, record its old value first. Leave unrelated values alone.
+4. The ICS service was already set to **Automatic (Delayed Start)** and was left unchanged. No scheduled task was added. Reboot and check the PC’s Wi-Fi, the headset’s internet, and the Virtual Desktop stream separately.
+
+DHCP and DNS came back after one confirmed reboot. That’s a result from this machine, not a guarantee for other Windows 11 builds. [Microsoft’s article on the registry value](https://learn.microsoft.com/en-us/troubleshoot/windows-client/networking/ics-not-work-after-computer-or-service-restart) applies to Windows 10 version 1709. If your setup works, don’t change the registry. To undo this change, remove only the value you added or restore its prior value, then restart.
