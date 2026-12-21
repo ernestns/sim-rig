@@ -1,46 +1,46 @@
 ---
 title: Sim Racing Rig
-description: An aluminum-profile cockpit, compact Mini-ITX PC, and wireless Quest 3.
+description: An 8020 cockpit, Mini-ITX PC, and wireless VR headset.
 ---
 
 # Sim Racing Rig
 
-An 8020-style aluminum-profile cockpit with a 12 Nm direct-drive wheelbase, a compact Mini-ITX PC, and a Quest 3 that streams PCVR over Wi-Fi.
+An 8020 aluminum cockpit, 12 nm direct-drive wheelbase, Mini-ITX PC, dedicated router that streams PCVR wirelessly to a Quest 3.
 
-## Cockpit and controls
+## Cockpit
 
 | Component | Hardware |
 |---|---|
 | Chassis | [Sim-Lab GT1 Evo](https://sim-lab.us/products/gt1-evo-simracing-cockpit) with [Sim-Lab caster wheels](https://sim-lab.us/products/caster-wheels-set) |
-| Seat | [Summit Racing Sport Black Nylon Seat (SUM-G1130L)](https://www.summitracing.com/parts/SUM-G1130L) |
-| Wheelbase | [SIMAGIC Alpha EVO, 12 Nm](https://simagic.com/products/simagic-alpha-evo-wheel-base-9nm-12nm-18nm) |
-| Wheel | [SIMAGIC GT1-SR Suede](https://simagic.com/products/gt1) |
+| Seat | [Summit Racing Sport Black Nylon Seat](https://www.summitracing.com/parts/SUM-G1130L) |
+| Wheelbase | [SIMAGIC Alpha EVO 12 Nm](https://simagic.com/products/simagic-alpha-evo-wheel-base-9nm-12nm-18nm) |
+| Wheel | [SIMAGIC GT1-SR](https://simagic.com/products/gt1) |
 | Pedals | [SIMAGIC P1000-RS](https://simagic.com/products/p1000-rs) |
-| Brake feedback | [SIMAGIC P-HPR reactor](https://simagic.com/products/p-hpr) with the [APS power supply](https://simhound.com/products/simagic-power-supply-for-p1000-p2000-accessories) |
+| Pedal Haptic | [SIMAGIC P-HPR reactor](https://simagic.com/products/p-hpr) and [APS power supply](https://simhound.com/products/simagic-power-supply-for-p1000-p2000-accessories) |
 
-## Compact Mini-ITX PC
+## PC
 
 | Component | Hardware |
 |---|---|
-| CPU | [AMD Ryzen 5 5600X3D](https://www.microcenter.com/product/674506/amd-ryzen-5-5600x3d-vermeer-am4-33ghz-6-core-boxed-processor-heatsink-not-included) |
-| GPU | [NVIDIA GeForce RTX 3070 Ti Founders Edition](https://www.nvidia.com/en-us/geforce/graphics-cards/30-series/rtx-3070-3070ti/), 8 GB |
-| Motherboard | [Gigabyte B550I AORUS PRO AX, rev. 1.0](https://www.gigabyte.com/us/Motherboard/B550I-AORUS-PRO-AX-rev-10/sp) |
-| Memory | [Corsair Vengeance LPX DDR4-3200 CL16](https://www.corsair.com/us/en/p/memory/cmk32gx4m2e3200c16/vengeancea-lpx-32gb-2-x-16gb-), 32 GB |
-| Storage | [Samsung 970 EVO Plus NVMe SSD](https://www.samsung.com/ie/business/memory-storage/nvme-ssd/970-evoplus-nvme-m2-ssd-mz-v7s1t0bw/), 1 TB |
-| Cooling | [Noctua NH-L12S](https://www.noctua.at/en/products/nh-l12s) and two [ARCTIC P12 PWM PST fans](https://www.arctic.de/en/P12-PWM-PST/P12-PWM-PST) |
-| Power supply | [Corsair SF750](https://www.corsair.com/us/en/p/psu/cp-9020186-na/sf-series-sf750-750-watt-80-plus-platinum-certified-high-performance-sfx-psu-cp-9020186-na), 750 W SFX |
+| CPU | [AMD Ryzen 5 5600X3D](https://www.cpubenchmark.net/cpu.php?id=5573) |
+| GPU | [NVIDIA GeForce RTX 3070 Ti Founders Edition](https://www.nvidia.com/en-us/geforce/graphics-cards/30-series/rtx-3070-3070ti/) |
+| Motherboard | [Gigabyte B550I AORUS PRO AX](https://www.gigabyte.com/us/Motherboard/B550I-AORUS-PRO-AX-rev-10/sp) |
+| Memory | 32 GB [Corsair Vengeance LPX DDR4-3200 CL16](https://www.corsair.com/us/en/p/memory/cmk32gx4m2e3200c16/vengeancea-lpx-32gb-2-x-16gb-) |
+| Storage | 1 TB [Samsung 970 EVO Plus NVMe SSD](https://www.samsung.com/ie/business/memory-storage/nvme-ssd/970-evoplus-nvme-m2-ssd-mz-v7s1t0bw/) |
+| Cooling | [Noctua NH-L12S](https://www.noctua.at/en/products/nh-l12s) and [ARCTIC P12 PWM PST fans](https://www.arctic.de/en/P12-PWM-PST/P12-PWM-PST) |
+| Power supply | [Corsair SF750](https://www.corsair.com/us/en/p/psu/cp-9020186-na/sf-series-sf750-750-watt-80-plus-platinum-certified-high-performance-sfx-psu-cp-9020186-na) |
 
-## Quest 3 and accessories
+## Display
 
-The PC connects by Ethernet to a dedicated [Google Nest Wifi Pro](https://store.google.com/us/product/nest_wifi_pro). The headset connects to the Nest over Wi-Fi and streams PCVR with [Virtual Desktop](https://www.vrdesktop.net/).
+Dedicated [Google Nest Wifi Pro](https://store.google.com/us/product/nest_wifi_pro) connects to the Quest 3 over Wi-Fi to stream PCVR with [Virtual Desktop](https://www.vrdesktop.net/).
 
 **[Wireless Quest 3 setup and troubleshooting](./wireless-quest-3.html)**
 
 | Component | Hardware |
 |---|---|
 | Headset | [Meta Quest 3](https://www.meta.com/quest/quest-3/) |
-| Head strap | [Meta Elite Strap with Battery](https://www.meta.com/quest/accessories/elite-strap-battery/) |
-| Facial interface | [AMVR Quest 3 Ice Silk Facial Interface](https://www.amvrshop.com/products/amvr-quest-3-facial-interface-q3fc3), Elite Strap fit |
+| Head strap | [Meta Elite Strap Battery](https://www.meta.com/quest/accessories/elite-strap-battery/) |
+| Facial interface | [AMVR Quest 3 Ice Silk Facial Interface](https://www.amvrshop.com/products/amvr-quest-3-facial-interface-q3fc3) |
 | Prescription inserts | [Zenni VR Prescription Lenses for Meta Quest 3](https://www.zennioptical.com/p/vr-inserts-meta-quest-3/VR70003/VR7000301) |
 | Headset stand | [AMVR Universal VR Headset Stand](https://www.amvrshop.com/products/vr-stand-for-quest-3-quest-2-pico-4) |
 | Lens cover | [AMVR dustproof lens cover](https://www.amvrshop.com/products/protective-lens-cover) |
