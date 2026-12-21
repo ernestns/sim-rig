@@ -5,18 +5,18 @@ description: An aluminum-profile cockpit, compact Mini-ITX PC, and wireless Ques
 
 # Sim Racing Rig
 
-An 8020-style aluminum-profile cockpit with a 12 Nm direct-drive wheelbase, a compact Mini-ITX PC, and a Quest 3 that streams PCVR over Wi-Fi. There’s no cable between the headset and the PC.
+An 8020-style aluminum-profile cockpit with a 12 Nm direct-drive wheelbase, a compact Mini-ITX PC, and a Quest 3 that streams PCVR over Wi-Fi.
 
 ## Cockpit and controls
 
 | Component | Hardware |
 |---|---|
-| Chassis | [Sim-Lab GT1 Evo](https://sim-lab.eu/en-gb/products/gt1-evo-sim-racing-cockpit) with [Sim-Lab caster wheels](https://sim-lab.eu/en-gb/products/caster-wheels-set) |
+| Chassis | [Sim-Lab GT1 Evo](https://sim-lab.us/products/gt1-evo-simracing-cockpit) with [Sim-Lab caster wheels](https://sim-lab.us/products/caster-wheels-set) |
 | Seat | [Summit Racing Sport Black Nylon Seat (SUM-G1130L)](https://www.summitracing.com/parts/SUM-G1130L) |
 | Wheelbase | [SIMAGIC Alpha EVO, 12 Nm](https://simagic.com/products/simagic-alpha-evo-wheel-base-9nm-12nm-18nm) |
 | Wheel | [SIMAGIC GT1-SR Suede](https://simagic.com/products/gt1) |
-| Pedals | [SIMAGIC P1000-RS](https://simagic.com/products/p1000-rs), standard upright mounting |
-| Planned brake feedback | One [SIMAGIC P-HPR reactor](https://simagic.com/products/p-hpr) with the [APS power supply](https://simhound.com/products/simagic-power-supply-for-p1000-p2000-accessories) |
+| Pedals | [SIMAGIC P1000-RS](https://simagic.com/products/p1000-rs) |
+| Brake feedback | [SIMAGIC P-HPR reactor](https://simagic.com/products/p-hpr) with the [APS power supply](https://simhound.com/products/simagic-power-supply-for-p1000-p2000-accessories) |
 
 ## Compact Mini-ITX PC
 
