@@ -15,7 +15,13 @@ Home Wi-Fi → Windows PC → Ethernet → Nest Wifi Pro → dedicated Wi-Fi →
               internet       wired     bridge mode                    Virtual Desktop
 ```
 
-If your PC can already plug into your main router by Ethernet and your headset has a strong Wi-Fi connection to that router, start there. You may not need Internet Connection Sharing (ICS) or a second access point at all.
+## Choose the Wi-Fi link
+
+**For this rig, use a dedicated access point near the seat, wired to the PC.** This is the layout used in the original troubleshooting: home Wi-Fi is the PC’s internet connection, and the dedicated Nest handles the headset’s local VR stream. A dedicated access point keeps that Wi-Fi link from competing with other devices connected to it, but it doesn’t eliminate interference from nearby networks or guarantee a spike-free stream.
+
+[Virtual Desktop’s published baseline](https://www.vrdesktop.net/) is a PC wired to a 5 GHz Wi-Fi router. An existing router can work if the PC is wired to it and the headset’s stream stays stable while the household is using the network. A strong signal alone isn’t enough. If you see recurring network latency spikes or dropped frames on shared Wi-Fi, try a nearby dedicated access point.
+
+**Try 6 GHz if both devices support it and the access point is nearby.** It can be less congested, but it isn’t required, and a stable 5 GHz link is preferable to an unstable 6 GHz one. The [Quest 3](https://developers.meta.com/vr/resources/compare-devices/) and [Nest Wifi Pro](https://support.google.com/googlehome/answer/6280668) both support Wi-Fi 6E. The Nest [uses the same network name across bands](https://support.google.com/googlehome/answer/6293481), and the headset chooses which band to join. Don’t assume a dedicated Wi-Fi name means 6 GHz. The original troubleshooting confirmed the dedicated network layout and recovery after reboot, not which band the headset used.
 
 ## Set up the dedicated link
 
