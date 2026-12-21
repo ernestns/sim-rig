@@ -22,7 +22,7 @@ An 8020-style aluminum-profile cockpit with a 12 Nm direct-drive wheelbase, a co
 
 | Component | Hardware |
 |---|---|
-| CPU | [AMD Ryzen 5 5600X3D](https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen/ryzen-5000-series/amd-ryzen-5-5600x3d.html) |
+| CPU | [AMD Ryzen 5 5600X3D](https://www.microcenter.com/product/674506/amd-ryzen-5-5600x3d-vermeer-am4-33ghz-6-core-boxed-processor-heatsink-not-included) |
 | GPU | [NVIDIA GeForce RTX 3070 Ti Founders Edition](https://www.nvidia.com/en-us/geforce/graphics-cards/30-series/rtx-3070-3070ti/), 8 GB |
 | Motherboard | [Gigabyte B550I AORUS PRO AX, rev. 1.0](https://www.gigabyte.com/us/Motherboard/B550I-AORUS-PRO-AX-rev-10/sp) |
 | Memory | [Corsair Vengeance LPX DDR4-3200 CL16](https://www.corsair.com/us/en/p/memory/cmk32gx4m2e3200c16/vengeancea-lpx-32gb-2-x-16gb-), 32 GB |
