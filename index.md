@@ -11,13 +11,13 @@ An 8020 aluminum cockpit, 12 nm direct-drive wheelbase, Mini-ITX PC, dedicated r
 
 | Component | Hardware |
 |---|---|
-| Chassis | [Sim-Lab GT1 Evo](https://sim-lab.us/products/gt1-evo-simracing-cockpit) with [Sim-Lab caster wheels](https://sim-lab.us/products/caster-wheels-set) |
+| Chassis | [Sim-Lab GT1 Evo](https://sim-lab.us/products/gt1-evo-simracing-cockpit) with [caster wheels](https://sim-lab.us/products/caster-wheels-set) |
 | Seat | [Summit Racing Sport Black Nylon Seat](https://www.summitracing.com/parts/SUM-G1130L) |
 | Wheelbase | [SIMAGIC Alpha EVO 12 Nm](https://simagic.com/products/simagic-alpha-evo-wheel-base-9nm-12nm-18nm) |
 | Wheel | [SIMAGIC GT1-SR](https://simagic.com/products/gt1) |
 | Pedals | [SIMAGIC P1000-RS](https://simagic.com/products/p1000-rs) |
-| Pedal Haptic | [SIMAGIC P-HPR reactor](https://simagic.com/products/p-hpr) and [APS power supply](https://simhound.com/products/simagic-power-supply-for-p1000-p2000-accessories) |
-| Cable management | [Brightroom Small Wire Basket (Black)](https://www.target.com/p/-/A-89709880) |
+| Haptic | [SIMAGIC P-HPR reactor](https://simagic.com/products/p-hpr) and [APS power supply](https://simhound.com/products/simagic-power-supply-for-p1000-p2000-accessories) |
+| Cables | [Wire Basket](https://www.target.com/p/-/A-89709880) |
 
 **[Cable management](./cable-management.html)**
 
@@ -25,26 +25,27 @@ An 8020 aluminum cockpit, 12 nm direct-drive wheelbase, Mini-ITX PC, dedicated r
 
 | Component | Hardware |
 |---|---|
-| Case | [FormD T1 v1.1 (Sidearm)](https://sff.gg/db/formd-t1-v11/) |
-| CPU | [AMD Ryzen 5 5600X3D](https://www.cpubenchmark.net/cpu.php?id=5573) |
-| GPU | [NVIDIA GeForce RTX 3070 Ti Founders Edition](https://www.nvidia.com/en-us/geforce/graphics-cards/30-series/rtx-3070-3070ti/) |
-| Motherboard | [Gigabyte B550I AORUS PRO AX](https://www.gigabyte.com/us/Motherboard/B550I-AORUS-PRO-AX-rev-10/sp) |
-| Memory | 32 GB [Corsair Vengeance LPX DDR4-3200 CL16](https://www.corsair.com/us/en/p/memory/cmk32gx4m2e3200c16/vengeancea-lpx-32gb-2-x-16gb-) |
-| Storage | 1 TB [Samsung 970 EVO Plus NVMe SSD](https://www.samsung.com/ie/business/memory-storage/nvme-ssd/970-evoplus-nvme-m2-ssd-mz-v7s1t0bw/) |
-| Cooling | [Noctua NH-L12S](https://www.noctua.at/en/products/nh-l12s) and [ARCTIC P12 PWM PST fans](https://www.arctic.de/en/P12-PWM-PST/P12-PWM-PST) |
-| Power supply | [Corsair SF750](https://www.corsair.com/us/en/p/psu/cp-9020186-na/sf-series-sf750-750-watt-80-plus-platinum-certified-high-performance-sfx-psu-cp-9020186-na) |
+| CPU | [AMD Ryzen 5 5600X3D](https://www.cpubenchmark.net/cpu.php?id=5573) with [Noctua NH-L12S](https://www.noctua.at/en/products/nh-l12s) |
+| GPU | [NVIDIA GeForce RTX 3070 Ti FE](https://www.nvidia.com/en-us/geforce/graphics-cards/30-series/rtx-3070-3070ti/) |
+| MB | [Gigabyte B550I AORUS PRO AX](https://www.gigabyte.com/us/Motherboard/B550I-AORUS-PRO-AX-rev-10/sp) |
+| RAM | [Corsair Vengeance LPX DDR4-3200 CL16](https://www.corsair.com/us/en/p/memory/cmk32gx4m2e3200c16/vengeancea-lpx-32gb-2-x-16gb-) 32 GB |
+| SDD | [Samsung 970 EVO Plus NVMe](https://www.samsung.com/ie/business/memory-storage/nvme-ssd/970-evoplus-nvme-m2-ssd-mz-v7s1t0bw/) 1 TB |
+| PSU | [Corsair SF750](https://www.corsair.com/us/en/p/psu/cp-9020186-na/sf-series-sf750-750-watt-80-plus-platinum-certified-high-performance-sfx-psu-cp-9020186-na) |
+| Case | [FormD T1 v1.1 Sidearm](https://sff.gg/db/formd-t1-v11/) with [ARCTIC P12 PWM PST fans](https://www.arctic.de/en/P12-PWM-PST/P12-PWM-PST) |
 
 ## Display
 
-Dedicated [Google Nest Wifi Pro](https://store.google.com/us/product/nest_wifi_pro) connects to the Quest 3 over Wi-Fi to stream PCVR with [Virtual Desktop](https://www.vrdesktop.net/).
+Quest 3 with dedicated router.
 
-**[Wireless Quest 3 setup and troubleshooting](./wireless-quest-3.html)**
+**[Fully wireless Quest 3 setup and troubleshooting](./wireless-quest-3.html)**
 
 | Component | Hardware |
 |---|---|
 | Headset | [Meta Quest 3](https://www.meta.com/quest/quest-3/) |
 | Head strap | [Meta Elite Strap Battery](https://www.meta.com/quest/accessories/elite-strap-battery/) |
 | Facial interface | [AMVR Quest 3 Ice Silk Facial Interface](https://www.amvrshop.com/products/amvr-quest-3-facial-interface-q3fc3) |
-| Prescription inserts | [Zenni VR Prescription Lenses for Meta Quest 3](https://www.zennioptical.com/p/vr-inserts-meta-quest-3/VR70003/VR7000301) |
-| Headset stand | [AMVR Universal VR Headset Stand](https://www.amvrshop.com/products/vr-stand-for-quest-3-quest-2-pico-4) |
+| Lens inserts | [Zenni VR Prescription Lenses for Meta Quest 3](https://www.zennioptical.com/p/vr-inserts-meta-quest-3/VR70003/VR7000301) |
 | Lens cover | [AMVR dustproof lens cover](https://www.amvrshop.com/products/protective-lens-cover) |
+| Stand | [AMVR Universal VR Headset Stand](https://www.amvrshop.com/products/vr-stand-for-quest-3-quest-2-pico-4) |
+| Dedicated router | [Google Nest Wifi Pro](https://store.google.com/us/product/nest_wifi_pro) |
+| Software | [Virtual Desktop](https://www.vrdesktop.net/) |
