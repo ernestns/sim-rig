@@ -17,11 +17,15 @@ An 8020 aluminum cockpit, 12 nm direct-drive wheelbase, Mini-ITX PC, dedicated r
 | Wheel | [SIMAGIC GT1-SR](https://simagic.com/products/gt1) |
 | Pedals | [SIMAGIC P1000-RS](https://simagic.com/products/p1000-rs) |
 | Pedal Haptic | [SIMAGIC P-HPR reactor](https://simagic.com/products/p-hpr) and [APS power supply](https://simhound.com/products/simagic-power-supply-for-p1000-p2000-accessories) |
+| Cable management | [Brightroom Small Wire Basket (Black)](https://www.target.com/p/-/A-89709880) |
+
+**[Cable management](./cable-management.html)**
 
 ## PC
 
 | Component | Hardware |
 |---|---|
+| Case | [FormD T1 v1.1 (Sidearm)](https://sff.gg/db/formd-t1-v11/) |
 | CPU | [AMD Ryzen 5 5600X3D](https://www.cpubenchmark.net/cpu.php?id=5573) |
 | GPU | [NVIDIA GeForce RTX 3070 Ti Founders Edition](https://www.nvidia.com/en-us/geforce/graphics-cards/30-series/rtx-3070-3070ti/) |
 | Motherboard | [Gigabyte B550I AORUS PRO AX](https://www.gigabyte.com/us/Motherboard/B550I-AORUS-PRO-AX-rev-10/sp) |
