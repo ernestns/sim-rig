@@ -10,10 +10,14 @@ permalink: /wireless-quest-3.html
 
 The headset has no USB or Link cable to the PC. The one wired hop is between the PC and the access point. This layout is for a PC that already gets internet over home Wi-Fi and has a free Ethernet port.
 
-```text
-Home Wi-Fi → Windows PC → Ethernet → Nest Wifi Pro → dedicated Wi-Fi → Quest 3
-              internet       wired     bridge mode                    Virtual Desktop
+```mermaid
+flowchart LR
+    home["Home Wi-Fi"] -->|Internet| pc["Windows PC"]
+    pc -->|Ethernet| nest["Nest Wifi Pro<br/>(bridge mode)"]
+    nest -->|Dedicated Wi-Fi| quest["Quest 3<br/>(Virtual Desktop)"]
 ```
+
+The Virtual Desktop stream starts at the PC and travels through the Nest to the headset. Home Wi-Fi supplies internet access.
 
 ## Choose the Wi-Fi link
 
@@ -44,3 +48,27 @@ Home Wi-Fi → Windows PC → Ethernet → Nest Wifi Pro → dedicated Wi-Fi →
 4. The ICS service was already set to **Automatic (Delayed Start)** and was left unchanged. No scheduled task was added. Reboot and check the PC’s Wi-Fi, the headset’s internet, and the Virtual Desktop stream separately.
 
 DHCP and DNS came back after one confirmed reboot. That’s a result from this machine, not a guarantee for other Windows 11 builds. [Microsoft’s article on the registry value](https://learn.microsoft.com/en-us/troubleshoot/windows-client/networking/ics-not-work-after-computer-or-service-restart) applies to Windows 10 version 1709. If your setup works, don’t change the registry. To undo this change, remove only the value you added or restore its prior value, then restart.
+
+<script type="module">
+  import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@11.12.2/dist/mermaid.esm.min.mjs";
+  mermaid.initialize({ startOnLoad: false });
+  const blocks = document.querySelectorAll("pre code.language-mermaid, .language-mermaid pre code");
+  for (const [index, block] of blocks.entries()) {
+    const source = block.textContent;
+    const figure = document.createElement("figure");
+    figure.style.cssText = "margin: 1em auto; text-align: center";
+    block.closest("pre").after(figure);
+    let direction;
+    const observer = new ResizeObserver(async ([entry]) => {
+      const next = entry.contentRect.width < 800 ? "TD" : "LR";
+      if (next === direction) return;
+      direction = next;
+      const { svg } = await mermaid.render("questDiagram" + index + next,
+        source.replace("flowchart LR", "flowchart " + next));
+      if (direction !== next) return;
+      figure.innerHTML = svg;
+      block.closest("pre").hidden = true;
+    });
+    observer.observe(figure);
+  }
+</script>

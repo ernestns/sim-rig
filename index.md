@@ -17,7 +17,9 @@ An 8020 aluminum cockpit, 12 nm direct-drive wheelbase, Mini-ITX PC, dedicated r
 | Wheel | [SIMAGIC GT1-SR](https://simagic.com/products/gt1) |
 | Pedals | [SIMAGIC P1000-RS](https://simagic.com/products/p1000-rs) |
 | Haptic | [SIMAGIC P-HPR reactor](https://simagic.com/products/p-hpr) and [APS power supply](https://simhound.com/products/simagic-power-supply-for-p1000-p2000-accessories) |
-| Cables | [Wire Basket](https://www.target.com/p/-/A-89709880) |
+| Cables | [Legal Paper Wire Basket](https://www.walmart.com/ip/Fellowes-2-Tier-Workstation-Legal-Size-Desk-Tray-Organizer-Black/14939104) |
+| PC mount | [PC shelf](https://www.amazon.com/dp/B07739BDK7) |
+| Power | [Power strip](https://www.amazon.com/dp/B0DXVFBBXW) |
 
 **[Cable management](./cable-management.html)**
 
